@@ -1,0 +1,5 @@
+# Optionnel : active le modele Hugging Face reel.
+# Peut etre lourd pour Streamlit Community Cloud.
+transformers==4.47.1
+torch==2.5.1
+
